@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Bookstore — Search Feature</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="searchStyle.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">OB</div>
+      <div>
+        <h1>Online Bookstore — Search Feature</h1>
+        <p class="lead">Branch: <strong>feature-search-bar</strong> · Search books easily</p>
+      </div>
+    </header>
+
+    <section aria-label="search-area">
+      <div class="search-wrap">
+        <div class="search">
+          <label for="q" class="sr-only">Search books</label>
+          <input id="q" type="search" placeholder="Search by title, author, or ISBN..." autocomplete="off" />
+          <div class="icon">🔍</div>
+          <div id="suggestions" class="suggestions" hidden></div>
+        </div>
+
+        <div class="filters">
+          <select id="category" class="btn" aria-label="Category">
+            <option value="all">All</option>
+            <option value="fiction">Fiction</option>
+            <option value="nonfiction">Non-fiction</option>
+            <option value="sci">Science</option>
+            <option value="cs">Computer Science</option>
+          </select>
+          <button id="searchBtn" class="btn primary">Search</button>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:12px;justify-content:space-between;">
+        <div class="muted">Tip: Try “algorithms” or “history”</div>
+        <div class="muted">Results: <span id="resultCount">0</span></div>
+      </div>
+
+      <div id="results" class="results" aria-live="polite"></div>
+    </section>
+  </div>
+
+  <!-- External JS -->
+  <script src="search.js"></script>
+</body>
+</html>

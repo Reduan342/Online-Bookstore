@@ -1,0 +1,173 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #0b1320;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 36px auto;
+  padding: 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(9,30,66,0.08);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.logo {
+  width: 56px;
+  height: 56px;
+  background: linear-gradient(135deg, #6b8cff, #9be7ff);
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0;
+}
+
+p.lead {
+  margin: 0;
+  color: #485068;
+}
+
+.search-wrap {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.search {
+  flex: 1;
+  position: relative;
+}
+
+.search input[type="search"] {
+  width: 100%;
+  padding: 14px 48px 14px 18px;
+  border-radius: 10px;
+  border: 1px solid #e6e9f2;
+  font-size: 15px;
+}
+
+.search .icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0.6;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  background: #eef3ff;
+  border: 1px solid #d8e2ff;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: #2f6bfd;
+  color: #fff;
+  border: none;
+}
+
+.suggestions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: #fff;
+  border: 1px solid #e6e9f2;
+  border-top: 0;
+  border-radius: 8px;
+  padding: 8px;
+  margin-top: 6px;
+  box-shadow: 0 6px 16px rgba(15,23,42,0.06);
+  z-index: 30;
+}
+
+.suggest-item {
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.suggest-item:hover {
+  background: #f2f6ff;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.card {
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #eef3f9;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #576077;
+  margin-top: 6px;
+}
+
+.price {
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.empty {
+  padding: 30px;
+  text-align: center;
+  color: #6e7b96;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.muted {
+  color: #6e7b96;
+}
+
+@media (max-width: 640px) {
+  .app {
+    margin: 16px;
+    padding: 16px;
+  }
+  header {
+    gap: 12px;
+  }
+}
